@@ -7,3 +7,4 @@ plotly
 numpy
 matplotlib
 scikit-learn
+requests
